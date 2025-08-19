@@ -407,7 +407,6 @@ img { max-width: 100%; height: auto; display: block; }
         opacity: 1;
         transform: translateX(0);
     }
-}
 
 /* Add scroll class to navbar */
 .navbar.scrolled {
@@ -1375,6 +1374,15 @@ textarea.form-control {
     
     .hero-subtitle {
         font-size: 1.6rem;
+        margin-bottom: 3rem;
+    }
+    
+    .hero .cta-button {
+        display: inline-block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        position: relative !important;
+        transform: none !important;
     }
     
     .hero-canvas {
@@ -1389,6 +1397,9 @@ textarea.form-control {
     
     .about-image {
         max-width: 100%;
+        display: block !important;
+        margin: 0 auto 3rem !important;
+        width: 80%;
     }
     
     .skills-grid {
